@@ -132,12 +132,15 @@
       <strong>None.</strong> True Mirror Camera (published by Codex Interactive) does not collect, store on external servers, transmit, sell, or share any personal information, usage analytics, device identifiers, location data, or diagnostics. No account or sign-in is required.
     </p>
 
-    <h2>2. Camera Permission</h2>
+    <h2>2. Permissions</h2>
     <p>
-      The app requests one runtime permission: <code>android.permission.CAMERA</code>. Camera frames are processed strictly in memory on your device solely to display the live preview, apply live filters, freeze the preview frame, and capture photos when you press the shutter button or a hardware volume/camera key.
+      The app requests the <code>android.permission.CAMERA</code> runtime permission. Camera frames are processed strictly in memory on your device solely to display the live preview, apply live filters, freeze the preview frame, and capture photos when you press the shutter button or a hardware volume/camera key.
     </p>
     <p>
-      The app does <strong>not</strong> request microphone, location, contacts, storage read, or internet permissions.
+      On <strong>Android 9 and older only</strong> (<code>maxSdkVersion="28"</code>), the app also requests <code>android.permission.WRITE_EXTERNAL_STORAGE</code> solely to save your captured photos into the local <code>Pictures/True Mirror Camera</code> gallery folder. On Android 10 and newer, no storage permission is requested.
+    </p>
+    <p>
+      The app does <strong>not</strong> request microphone, location, contacts, storage read, or internet permissions on any Android version.
     </p>
 
     <h2>3. Local Photo Storage &amp; App Preferences</h2>
